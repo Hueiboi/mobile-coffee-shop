@@ -21,7 +21,3 @@
 [./assets/video1.mp4](./assets/video1.mp4)
 
 </details>
-
----
-
-# mobile-coffee-shop
